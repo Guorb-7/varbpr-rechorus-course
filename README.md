@@ -1,7 +1,5 @@
 # VarBPR 在 ReChorus 中的复现
 
-机器学习课程期末作业。成员：郭容冰（24334037）、陈思伊（24334022）。
-
 本项目把 VarBPR 的多正负采样、先验、变分权重推断、Exact 和 Plug-in 损失移植进 ReChorus，使用框架自己的 Reader、Runner、优化器、模型保存和评估接口。没有使用作者独立训练程序替代框架实现。
 
 ## 提交内容与主要文件
@@ -132,7 +130,5 @@ python scripts/summarize_submission.py --records results --out analysis_new --pl
 ## 溯源与提交
 
 源码与结果文件哈希在 `MANIFEST.sha256`。模型权重、虚拟环境、缓存、交互数据未打包；原实验电脑的权重仍保存在原项目 `results/`，归档中提供权重哈希，可按命令重新训练。
-
-实际分工尚待两位成员填写。当前没有填写个人仓库链接，也没有执行账号上传；最终按课程要求发布代码后，须把真实仓库地址补进报告。
 
 来源与许可：ReChorus采用MIT，见 `LICENSE`；VarBPR采用Apache-2.0，见 `LICENSE.VarBPR` 与 `VARBPR_NOTICE.txt`。上游代码和作者标注保留，提交号见 `upstream_versions.json`。MovieLens使用请遵守提供者条款并引用Harper与Konstan（2015，DOI:10.1145/2827872）。论文为Liu等（2026），DOI:10.1109/TPAMI.2026.3672705；方法阅读版本 https://arxiv.org/abs/2503.11067v2 。
