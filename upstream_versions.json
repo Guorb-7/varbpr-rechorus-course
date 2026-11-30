@@ -1,0 +1,10 @@
+{
+  "ReChorus": {
+    "url": "https://github.com/THUwangcy/ReChorus",
+    "commit": "c164ec4303cc20ddcfbd1b57de366a481811d1e5"
+  },
+  "VarBPR": {
+    "url": "https://github.com/liubin06/VariationalBPR",
+    "commit": "97f61a83246bb148c8ad1f626053a1cc28c8699f"
+  }
+}

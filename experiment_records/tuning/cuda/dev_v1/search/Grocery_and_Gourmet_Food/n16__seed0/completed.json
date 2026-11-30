@@ -1,0 +1,32 @@
+{
+  "dataset": "Grocery_and_Gourmet_Food",
+  "candidate": "n16",
+  "config": {
+    "var_m": 2,
+    "var_n": 16,
+    "var_loss": "exact",
+    "cpos": 4.0,
+    "cneg": 4.0,
+    "pos_rarity": 0.0,
+    "pos_hardness": 0.0,
+    "pos_quality": 0.0,
+    "neg_popularity": 0.0,
+    "neg_hardness": 0.0,
+    "neg_badquality": 0.0,
+    "l2": 1e-06
+  },
+  "seed": 0,
+  "best_epoch": 99,
+  "seconds": 305.06,
+  "validation_only": true,
+  "dev": {
+    "HR@5": 0.4273550848034875,
+    "NDCG@5": 0.31224362554735446,
+    "HR@10": 0.528029425788434,
+    "NDCG@10": 0.3450925154004352,
+    "HR@20": 0.6269327702472584,
+    "NDCG@20": 0.3699996453404624
+  },
+  "test": null,
+  "model_path": "/home/grb/Documents/Codex/2026-11-27/new-chat/outputs/varbpr-rechorus/results/tuning/cuda/dev_v1/search/Grocery_and_Gourmet_Food/n16__seed0/model.pt"
+}

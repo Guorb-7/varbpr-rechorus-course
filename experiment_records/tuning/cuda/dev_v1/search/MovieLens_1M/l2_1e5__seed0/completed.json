@@ -1,0 +1,32 @@
+{
+  "dataset": "MovieLens_1M",
+  "candidate": "l2_1e5",
+  "config": {
+    "var_m": 2,
+    "var_n": 4,
+    "var_loss": "exact",
+    "cpos": 4.0,
+    "cneg": 4.0,
+    "pos_rarity": 0.0,
+    "pos_hardness": 0.0,
+    "pos_quality": 0.0,
+    "neg_popularity": 0.0,
+    "neg_hardness": 0.0,
+    "neg_badquality": 0.0,
+    "l2": 1e-05
+  },
+  "seed": 0,
+  "best_epoch": 26,
+  "seconds": 425.3,
+  "validation_only": true,
+  "dev": {
+    "HR@5": 0.40749414519906324,
+    "NDCG@5": 0.27485454982395374,
+    "HR@10": 0.5866510538641686,
+    "NDCG@10": 0.33246755039139514,
+    "HR@20": 0.7689305230288837,
+    "NDCG@20": 0.3784428469070987
+  },
+  "test": null,
+  "model_path": "/home/grb/Documents/Codex/2026-11-27/new-chat/outputs/varbpr-rechorus/results/tuning/cuda/dev_v1/search/MovieLens_1M/l2_1e5__seed0/model.pt"
+}

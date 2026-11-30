@@ -1,0 +1,14 @@
+{
+  "dataset": "Grocery_and_Gourmet_Food",
+  "model": "VarBPRMF",
+  "seed": 1,
+  "epochs_budget": 100,
+  "best_epoch": 42,
+  "seconds": 139.65,
+  "HR@5": 0.3222,
+  "NDCG@5": 0.2236,
+  "HR@10": 0.4292,
+  "NDCG@10": 0.2583,
+  "HR@20": 0.5358,
+  "NDCG@20": 0.2851
+}

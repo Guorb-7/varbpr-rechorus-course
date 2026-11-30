@@ -1,0 +1,14 @@
+{
+  "dataset": "Grocery_and_Gourmet_Food",
+  "model": "BPRMF",
+  "seed": 2,
+  "epochs_budget": 100,
+  "best_epoch": 98,
+  "seconds": 62.05,
+  "HR@5": 0.3443,
+  "NDCG@5": 0.2382,
+  "HR@10": 0.4501,
+  "NDCG@10": 0.2727,
+  "HR@20": 0.553,
+  "NDCG@20": 0.2987
+}

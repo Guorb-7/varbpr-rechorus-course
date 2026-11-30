@@ -1,0 +1,46 @@
+{
+  "dataset": "MovieLens_1M",
+  "candidate": "n16",
+  "config": {
+    "var_m": 2,
+    "var_n": 16,
+    "var_loss": "exact",
+    "cpos": 4.0,
+    "cneg": 4.0,
+    "pos_rarity": 0.0,
+    "pos_hardness": 0.0,
+    "pos_quality": 0.0,
+    "neg_popularity": 0.0,
+    "neg_hardness": 0.0,
+    "neg_badquality": 0.0,
+    "l2": 1e-06
+  },
+  "seed": 2,
+  "epochs": 100,
+  "early_stop": 10,
+  "main_metric": "NDCG@20",
+  "validation_only": false,
+  "fingerprint": {
+    "source": {
+      "src/main.py": "c83d6f536bf3b0db850163e49cb770a7951da5378dda295b643c25ac867bb187",
+      "src/models/general/VarBPRMF.py": "897a37ce9e3f2b75f30a9a01d60ef2d54dfd1a28aff5e59858cb193c61ec94b1",
+      "src/helpers/BaseRunner.py": "75e45a2c2afe7ac99176a32e84d80034be1b0583cefd6807d591cfe4a924a4f2",
+      "src/helpers/BaseReader.py": "02f70f5d855b6af7f7f45fc186e67eb08d2041279afa68d00129b1ae49b4bcd9",
+      "src/models/BaseModel.py": "4f9c88ffd9392715485eff976fb9822cfb16ba61ec637801c6f85fadb9f3f8d4",
+      "scripts/tune_varbpr.py": "85fa9ace2e469abe6e805fb3eda8d5e96a96c536ca20df53b03cb7874da35c9c"
+    },
+    "data": {
+      "MovieLens_1M": {
+        "train": "21897014fd563cb73e056d4e1f646fa69bdb55a6397efb3a4f599e303685c1cc",
+        "dev": "6c71ef2b6b25b466b27a1f6756989499315efc3a66b7b5beef819a042084161c",
+        "test": "84d72a699b4f2dd24821acbdf3ff483a57b1e6d81bd3d454e37e5936a1adb3ef"
+      }
+    },
+    "python": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:34:02) [GCC 14.3.0]",
+    "torch": "2.7.0+cu128",
+    "torch_cuda": "12.8",
+    "device": "cuda"
+  },
+  "checkpoint": null,
+  "checkpoint_epoch": null
+}

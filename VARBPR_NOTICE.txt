@@ -1,0 +1,8 @@
+VarBPR core algorithm port based on the official implementation by Bin Liu et al.
+https://github.com/liubin06/VariationalBPR
+Paper: Variational Bayesian Personalized Ranking. IEEE TPAMI, 2026.
+DOI: 10.1109/TPAMI.2026.3672705
+Upstream VarBPR code is licensed under Apache License 2.0.
+ReChorus code retains its upstream MIT license in LICENSE.
+Port files: src/models/general/VarBPRMF.py and tests/test_varbpr.py.
+This port is an independent course reproduction, not an author-released benchmark.

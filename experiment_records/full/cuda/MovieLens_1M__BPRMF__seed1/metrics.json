@@ -1,0 +1,14 @@
+{
+  "dataset": "MovieLens_1M",
+  "model": "BPRMF",
+  "seed": 1,
+  "epochs_budget": 100,
+  "best_epoch": 18,
+  "seconds": 65.02,
+  "HR@5": 0.3695,
+  "NDCG@5": 0.2516,
+  "HR@10": 0.5529,
+  "NDCG@10": 0.3108,
+  "HR@20": 0.7436,
+  "NDCG@20": 0.3593
+}

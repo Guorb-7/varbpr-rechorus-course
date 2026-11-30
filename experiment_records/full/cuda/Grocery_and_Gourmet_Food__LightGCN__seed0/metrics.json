@@ -1,0 +1,14 @@
+{
+  "dataset": "Grocery_and_Gourmet_Food",
+  "model": "LightGCN",
+  "seed": 0,
+  "epochs_budget": 100,
+  "best_epoch": 86,
+  "seconds": 79.1,
+  "HR@5": 0.3713,
+  "NDCG@5": 0.257,
+  "HR@10": 0.4893,
+  "NDCG@10": 0.2953,
+  "HR@20": 0.5984,
+  "NDCG@20": 0.323
+}

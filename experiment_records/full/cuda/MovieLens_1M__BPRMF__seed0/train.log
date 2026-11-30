@@ -1,0 +1,70 @@
+INFO:root:Namespace(model_name='BPRMF', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-11-30 17:17:18 ---------------------------------------------
+INFO:root:
+===================================
+ Arguments          | Values       
+===================================
+ batch_size         | 1024        
+ data_appendix      |             
+ dataset            | MovieLens_1M
+ dropout            | 0           
+ early_stop         | 10          
+ emb_size           | 64          
+ epoch              | 100         
+ eval_batch_size    | 512         
+ gpu                | 0           
+ l2                 | 1e-06       
+ lr                 | 0.001       
+ main_metric        | NDCG@20     
+ num_neg            | 1           
+ num_workers        | 0           
+ optimizer          | Adam        
+ random_seed        | 0           
+ save_final_results | 0           
+ test_all           | 0           
+ topk               | 5,10,20     
+===================================
+INFO:root:Device: cuda
+INFO:root:Load corpus from /home/grb/Documents/Codex/2026-11-27/new-chat/outputs/varbpr-rechorus/data/MovieLens_1M/BaseReader.pkl
+INFO:root:#params: 586176
+INFO:root:BPRMF(
+  (u_embeddings): Embedding(6033, 64)
+  (i_embeddings): Embedding(3126, 64)
+)
+INFO:root:Test Before Training: (HR@5:0.0459,NDCG@5:0.0274,HR@10:0.0985,NDCG@10:0.0439,HR@20:0.1976,NDCG@20:0.0687)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=0.5098 [3.1 s]	dev=(HR@20:0.7014,NDCG@20:0.3319) [0.0 s] *
+INFO:root:Epoch 2     loss=0.3150 [2.4 s]	dev=(HR@20:0.7315,NDCG@20:0.3509) [0.0 s] *
+INFO:root:Epoch 3     loss=0.2860 [2.3 s]	dev=(HR@20:0.7412,NDCG@20:0.3524) [0.0 s] *
+INFO:root:Epoch 4     loss=0.2681 [2.3 s]	dev=(HR@20:0.7428,NDCG@20:0.3587) [0.0 s] *
+INFO:root:Epoch 5     loss=0.2542 [2.3 s]	dev=(HR@20:0.7498,NDCG@20:0.3638) [0.0 s] *
+INFO:root:Epoch 6     loss=0.2414 [2.4 s]	dev=(HR@20:0.7541,NDCG@20:0.3665) [0.0 s] *
+INFO:root:Epoch 7     loss=0.2294 [2.5 s]	dev=(HR@20:0.7588,NDCG@20:0.3703) [0.0 s] *
+INFO:root:Epoch 8     loss=0.2190 [2.4 s]	dev=(HR@20:0.7584,NDCG@20:0.3697) [0.0 s]
+INFO:root:Epoch 9     loss=0.2103 [2.3 s]	dev=(HR@20:0.7631,NDCG@20:0.3706) [0.0 s] *
+INFO:root:Epoch 10    loss=0.2043 [2.4 s]	dev=(HR@20:0.7674,NDCG@20:0.3733) [0.0 s] *
+INFO:root:Epoch 11    loss=0.1961 [2.4 s]	dev=(HR@20:0.7658,NDCG@20:0.3741) [0.0 s] *
+INFO:root:Epoch 12    loss=0.1930 [2.4 s]	dev=(HR@20:0.7662,NDCG@20:0.3742) [0.0 s] *
+INFO:root:Epoch 13    loss=0.1877 [2.3 s]	dev=(HR@20:0.7623,NDCG@20:0.3731) [0.0 s]
+INFO:root:Epoch 14    loss=0.1824 [2.4 s]	dev=(HR@20:0.7666,NDCG@20:0.3771) [0.0 s] *
+INFO:root:Epoch 15    loss=0.1787 [2.3 s]	dev=(HR@20:0.7658,NDCG@20:0.3758) [0.0 s]
+INFO:root:Epoch 16    loss=0.1744 [2.4 s]	dev=(HR@20:0.7670,NDCG@20:0.3779) [0.0 s] *
+INFO:root:Epoch 17    loss=0.1715 [2.2 s]	dev=(HR@20:0.7666,NDCG@20:0.3762) [0.0 s]
+INFO:root:Epoch 18    loss=0.1671 [2.3 s]	dev=(HR@20:0.7654,NDCG@20:0.3725) [0.0 s]
+INFO:root:Epoch 19    loss=0.1639 [2.3 s]	dev=(HR@20:0.7619,NDCG@20:0.3748) [0.0 s]
+INFO:root:Epoch 20    loss=0.1603 [2.2 s]	dev=(HR@20:0.7662,NDCG@20:0.3761) [0.0 s]
+INFO:root:Epoch 21    loss=0.1571 [2.3 s]	dev=(HR@20:0.7631,NDCG@20:0.3751) [0.0 s]
+INFO:root:Epoch 22    loss=0.1543 [2.3 s]	dev=(HR@20:0.7635,NDCG@20:0.3738) [0.0 s]
+INFO:root:Epoch 23    loss=0.1523 [2.4 s]	dev=(HR@20:0.7607,NDCG@20:0.3742) [0.0 s]
+INFO:root:Epoch 24    loss=0.1489 [2.4 s]	dev=(HR@20:0.7603,NDCG@20:0.3735) [0.0 s]
+INFO:root:Epoch 25    loss=0.1468 [2.3 s]	dev=(HR@20:0.7568,NDCG@20:0.3730) [0.0 s]
+INFO:root:Early stop at 25 based on dev result.
+INFO:root:
+Best Iter(dev)=   16	 dev=(HR@20:0.7670,NDCG@20:0.3779) [59.8 s] 
+INFO:root:Load model from /home/grb/Documents/Codex/2026-11-27/new-chat/outputs/varbpr-rechorus/results/full/cuda/MovieLens_1M__BPRMF__seed0/model.pt
+INFO:root:
+Dev  After Training: (HR@5:0.4040,NDCG@5:0.2741,HR@10:0.5777,NDCG@10:0.3302,HR@20:0.7670,NDCG@20:0.3779)
+INFO:root:
+Test After Training: (HR@5:0.3699,NDCG@5:0.2526,HR@10:0.5532,NDCG@10:0.3119,HR@20:0.7429,NDCG@20:0.3598)
+INFO:root:
+--------------------------------------------- END: 2026-11-30 17:18:19 ---------------------------------------------

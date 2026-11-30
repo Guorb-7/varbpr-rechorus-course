@@ -1,0 +1,212 @@
+[
+  {
+    "original_relative_path": "results/full/cuda/MovieLens_1M__VarBPRMF__seed2/model.pt",
+    "bytes": 2397565,
+    "sha256": "da041cae7a38fad58f64d4128c03105d1ab879ecd4b15169b0a374577d89113f"
+  },
+  {
+    "original_relative_path": "results/full/cuda/MovieLens_1M__VarBPRMF__seed1/model.pt",
+    "bytes": 2397565,
+    "sha256": "d4d308026f0400216211447e8745a1f878c9ec9be60dc7392d9f29aab0dc6164"
+  },
+  {
+    "original_relative_path": "results/full/cuda/Grocery_and_Gourmet_Food__VarBPRMF__seed2/model.pt",
+    "bytes": 6131581,
+    "sha256": "c27451a2b8111259204d3e55d17fe7bb1983588108f98ea87440a12d886eee30"
+  },
+  {
+    "original_relative_path": "results/full/cuda/Grocery_and_Gourmet_Food__LightGCN__seed2/model.pt",
+    "bytes": 10867529,
+    "sha256": "ad48bc10450a88a35d81d938efca01295a4ccf7fe5f0cb5faa759988d49b51c5"
+  },
+  {
+    "original_relative_path": "results/full/cuda/Grocery_and_Gourmet_Food__BPRMF__seed0/model.pt",
+    "bytes": 5991253,
+    "sha256": "881eca44c7cdfe32b1eb5c17a4b85b13a6788778057082ed7c11d74988270ea5"
+  },
+  {
+    "original_relative_path": "results/full/cuda/MovieLens_1M__LightGCN__seed2/model.pt",
+    "bytes": 25097673,
+    "sha256": "e7f64fe0f87c97468b5d7c040b656f998ce39b79aad0f8dbae371f59f851a158"
+  },
+  {
+    "original_relative_path": "results/full/cuda/MovieLens_1M__BPRMF__seed2/model.pt",
+    "bytes": 2346581,
+    "sha256": "b2b503162b664ad7702d0267d48dd4fc1959ae4d2df9c86a8508c45abd71b2b4"
+  },
+  {
+    "original_relative_path": "results/full/cuda/Grocery_and_Gourmet_Food__VarBPRMF__seed0/model.pt",
+    "bytes": 6131581,
+    "sha256": "4dff6507211e061432db2ce5133940c14507b59847b5c05c5bfba3758fe0485d"
+  },
+  {
+    "original_relative_path": "results/full/cuda/Grocery_and_Gourmet_Food__VarBPRMF__seed1/model.pt",
+    "bytes": 6131581,
+    "sha256": "1924c5c1876e33a847254e3b6834a231877a88bf8e51f08794bf268832829436"
+  },
+  {
+    "original_relative_path": "results/full/cuda/MovieLens_1M__LightGCN__seed1/model.pt",
+    "bytes": 25097673,
+    "sha256": "1b57a44ee8c07e8bbceece7e37ecb2c6980ce2256e2fc1734684fc6a13820af8"
+  },
+  {
+    "original_relative_path": "results/full/cuda/Grocery_and_Gourmet_Food__BPRMF__seed1/model.pt",
+    "bytes": 5991253,
+    "sha256": "3f0778cdef36f73ad05c92dcfd59527ba0c785fa38c26f651509c4e6b1806b1e"
+  },
+  {
+    "original_relative_path": "results/full/cuda/MovieLens_1M__LightGCN__seed0/model.pt",
+    "bytes": 25097673,
+    "sha256": "2e946d40d780f96712f1fb95e30ddd6c4356d2137e9c6f78417ba0eb844047ca"
+  },
+  {
+    "original_relative_path": "results/full/cuda/Grocery_and_Gourmet_Food__LightGCN__seed0/model.pt",
+    "bytes": 10867529,
+    "sha256": "7633baea56d3630920f64824392073cde7f790f21056cd1ef90de7a4132ef4c8"
+  },
+  {
+    "original_relative_path": "results/full/cuda/MovieLens_1M__VarBPRMF__seed0/model.pt",
+    "bytes": 2397565,
+    "sha256": "dd36ae428052d4238235aaabcadf4bd7ab1b0666f29d3778da9a00566480d801"
+  },
+  {
+    "original_relative_path": "results/full/cuda/Grocery_and_Gourmet_Food__BPRMF__seed2/model.pt",
+    "bytes": 5991253,
+    "sha256": "714aca3950edbcd8eca902531431c18039fc4e4fbb194c554cfcbbd886a3ece2"
+  },
+  {
+    "original_relative_path": "results/full/cuda/MovieLens_1M__BPRMF__seed0/model.pt",
+    "bytes": 2346581,
+    "sha256": "86a7cb4547d69288d26aabb7150904ff264559ac72f910da653861e02cfb28e3"
+  },
+  {
+    "original_relative_path": "results/full/cuda/MovieLens_1M__BPRMF__seed1/model.pt",
+    "bytes": 2346581,
+    "sha256": "cb212959ae755b51cf693bf25f0c1b8b8b95f3635e4a191efc8703934dd6835c"
+  },
+  {
+    "original_relative_path": "results/full/cuda/Grocery_and_Gourmet_Food__LightGCN__seed1/model.pt",
+    "bytes": 10867529,
+    "sha256": "d5a1c4773ec7186426bb4087ddc361373849abd79bcf6102191fab7a2c51c3de"
+  },
+  {
+    "original_relative_path": "results/tuning/cuda/dev_v1/confirm/Grocery_and_Gourmet_Food/l2_1e5__seed2/model.pt",
+    "bytes": 6131581,
+    "sha256": "bb0eb262f2c146c9c6b2e25adf3ed3856711df751dec05a756003b384df492c7"
+  },
+  {
+    "original_relative_path": "results/tuning/cuda/dev_v1/confirm/Grocery_and_Gourmet_Food/l2_1e5__seed1/model.pt",
+    "bytes": 6131581,
+    "sha256": "e5789ed29128489eab5e7dffbbcba0fd16605917d7025720dc71d06701976edb"
+  },
+  {
+    "original_relative_path": "results/tuning/cuda/dev_v1/confirm/MovieLens_1M/n16__seed2/model.pt",
+    "bytes": 2397565,
+    "sha256": "0cb93fb6885f6a1c17ff7145b43f16c4b07ffbf2c28037ed573b41091f638782"
+  },
+  {
+    "original_relative_path": "results/tuning/cuda/dev_v1/confirm/MovieLens_1M/n16__seed1/model.pt",
+    "bytes": 2397565,
+    "sha256": "e5027594b63f907eb14147b6c0fad297710153aa45641019c8798cbf281343d4"
+  },
+  {
+    "original_relative_path": "results/tuning/cuda/dev_v1/search/Grocery_and_Gourmet_Food/anchor__seed0/model.pt",
+    "bytes": 6131581,
+    "sha256": "52303a549a34921e042b1cd4407dfb28033533f14148a9896dcdaa6ae6089109"
+  },
+  {
+    "original_relative_path": "results/tuning/cuda/dev_v1/search/Grocery_and_Gourmet_Food/c1__seed0/model.pt",
+    "bytes": 6131581,
+    "sha256": "1d404d1f0895bff907155e594eec685f843d5c628e3b51461604c442c00a0ece"
+  },
+  {
+    "original_relative_path": "results/tuning/cuda/dev_v1/search/Grocery_and_Gourmet_Food/c8__seed0/model.pt",
+    "bytes": 6131581,
+    "sha256": "868fa299ec4f9934dfb559ff819a1edb1edb0b50ef4d44384e4e84ce8637a31f"
+  },
+  {
+    "original_relative_path": "results/tuning/cuda/dev_v1/search/Grocery_and_Gourmet_Food/m1__seed0/model.pt",
+    "bytes": 6131581,
+    "sha256": "b46dde468fdfdbf88d6247b435aa5cf9d43304163d3812bdef6a707bfc2b03ec"
+  },
+  {
+    "original_relative_path": "results/tuning/cuda/dev_v1/search/Grocery_and_Gourmet_Food/n16__seed0/model.pt",
+    "bytes": 6131581,
+    "sha256": "7d153b7f745f3e49145d720d9dd26c3039c2dd385f340d9e1926aba2534fd632"
+  },
+  {
+    "original_relative_path": "results/tuning/cuda/dev_v1/search/Grocery_and_Gourmet_Food/l2_1e5__seed0/model.pt",
+    "bytes": 6131581,
+    "sha256": "15aff8504228ad199a96fba6e0aa4ff5c36fdcb38191c5d8a3766d80405b73d7"
+  },
+  {
+    "original_relative_path": "results/tuning/cuda/dev_v1/search/MovieLens_1M/anchor__seed0/model.pt",
+    "bytes": 2397565,
+    "sha256": "569eef96e2a727fcb0cb54490036f0bbdbb78a34fb7349a092199f0e266781e0"
+  },
+  {
+    "original_relative_path": "results/tuning/cuda/dev_v1/search/MovieLens_1M/c1__seed0/model.pt",
+    "bytes": 2397565,
+    "sha256": "7d7aae9998a50c88cb8bc57de8e31f13549ef2a0ac28c2f2014972aafc84052d"
+  },
+  {
+    "original_relative_path": "results/tuning/cuda/dev_v1/search/MovieLens_1M/c8__seed0/model.pt",
+    "bytes": 2397565,
+    "sha256": "384625977fbcd228bb785399540c714ad0766a00cb13f88a5a15a381bdabc2d0"
+  },
+  {
+    "original_relative_path": "results/tuning/cuda/dev_v1/search/MovieLens_1M/m1__seed0/model.pt",
+    "bytes": 2397565,
+    "sha256": "19bddcfb77f8259efa338e7f5671f43011156d4bccd4e7fca1756f9c41c4fcc6"
+  },
+  {
+    "original_relative_path": "results/tuning/cuda/dev_v1/search/MovieLens_1M/n16__seed0/model.pt",
+    "bytes": 2397565,
+    "sha256": "3624bd18a12408c1ba121034bc973e2bcae88268fe95984f7dab4d7cd47c4ae4"
+  },
+  {
+    "original_relative_path": "results/tuning/cuda/dev_v1/search/MovieLens_1M/l2_1e5__seed0/model.pt",
+    "bytes": 2397565,
+    "sha256": "7d1b6b738f7eb5375f35c6991a80f2ec1497642e3123dd6cfc1fbabf2eabe26d"
+  },
+  {
+    "original_relative_path": "results/tuning/cuda/dev_v1/ablation/Grocery_and_Gourmet_Food/uniform_plugin__seed0/model.pt",
+    "bytes": 6131581,
+    "sha256": "ac1cfdd6624dde3b9674524f73b2a55f1f83131a8729ba508e4721c7f668e342"
+  },
+  {
+    "original_relative_path": "results/tuning/cuda/dev_v1/ablation/Grocery_and_Gourmet_Food/designed_exact__seed0/model.pt",
+    "bytes": 6131581,
+    "sha256": "b3da58fa137338f788b2c7af8bbdf137cd7c81eb91f284daa93eff4709445844"
+  },
+  {
+    "original_relative_path": "results/tuning/cuda/dev_v1/ablation/Grocery_and_Gourmet_Food/designed_plugin__seed0/model.pt",
+    "bytes": 6131581,
+    "sha256": "92271aa9c88deca323e15a98a55729b8d77ee49915ffe5aed379d49041c67ef0"
+  },
+  {
+    "original_relative_path": "results/tuning/cuda/dev_v1/ablation/Grocery_and_Gourmet_Food/uniform_exact__seed0/model.pt",
+    "bytes": 6131581,
+    "sha256": "52303a549a34921e042b1cd4407dfb28033533f14148a9896dcdaa6ae6089109"
+  },
+  {
+    "original_relative_path": "results/tuning/cuda/dev_v1/ablation/MovieLens_1M/uniform_plugin__seed0/model.pt",
+    "bytes": 2397565,
+    "sha256": "e7c50f2864c3579b34ea65807bf2384d13b7aadfbc60cb22d68a123ff6adff17"
+  },
+  {
+    "original_relative_path": "results/tuning/cuda/dev_v1/ablation/MovieLens_1M/designed_exact__seed0/model.pt",
+    "bytes": 2397565,
+    "sha256": "6126c12a9d37106f00681e61e2f1d787488e961e0e5de27dd5234e84ac137989"
+  },
+  {
+    "original_relative_path": "results/tuning/cuda/dev_v1/ablation/MovieLens_1M/designed_plugin__seed0/model.pt",
+    "bytes": 2397565,
+    "sha256": "7e317bd192a8cb75273a87a24f51b6b16fc531502bbaedd2578c9210e2607546"
+  },
+  {
+    "original_relative_path": "results/tuning/cuda/dev_v1/ablation/MovieLens_1M/uniform_exact__seed0/model.pt",
+    "bytes": 2397565,
+    "sha256": "569eef96e2a727fcb0cb54490036f0bbdbb78a34fb7349a092199f0e266781e0"
+  }
+]

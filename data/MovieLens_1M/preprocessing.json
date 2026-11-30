@@ -1,0 +1,20 @@
+{
+  "source": "https://files.grouplens.org/datasets/movielens/ml-1m.zip",
+  "raw_sha256": "a6898adb50b9ca05aa231689da44c217cb524e7ebd39d264c56e2832f2c54e20",
+  "recipe": "ReChorus bundled Top-K notebook adapted to executable script",
+  "differences": "Explicit Asia/Shanghai calendar days; equivalent uniform negative sampling, fixed local RNG; no context columns needed for general CF.",
+  "rating_threshold": 4,
+  "core": 5,
+  "calendar_day_cutoffs": [
+    831,
+    935
+  ],
+  "evaluation_negatives": 99,
+  "users": 6032,
+  "items": 3125,
+  "rows": {
+    "train": 568761,
+    "dev": 2562,
+    "test": 2874
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "dataset": "Grocery_and_Gourmet_Food",
+  "candidate": "c8",
+  "config": {
+    "var_m": 2,
+    "var_n": 4,
+    "var_loss": "exact",
+    "cpos": 8.0,
+    "cneg": 8.0,
+    "pos_rarity": 0.0,
+    "pos_hardness": 0.0,
+    "pos_quality": 0.0,
+    "neg_popularity": 0.0,
+    "neg_hardness": 0.0,
+    "neg_badquality": 0.0,
+    "l2": 1e-06
+  },
+  "seed": 0,
+  "epochs": 100,
+  "early_stop": 10,
+  "main_metric": "NDCG@20",
+  "validation_only": true,
+  "fingerprint": {
+    "source": {
+      "src/main.py": "c83d6f536bf3b0db850163e49cb770a7951da5378dda295b643c25ac867bb187",
+      "src/models/general/VarBPRMF.py": "897a37ce9e3f2b75f30a9a01d60ef2d54dfd1a28aff5e59858cb193c61ec94b1",
+      "src/helpers/BaseRunner.py": "75e45a2c2afe7ac99176a32e84d80034be1b0583cefd6807d591cfe4a924a4f2",
+      "src/helpers/BaseReader.py": "02f70f5d855b6af7f7f45fc186e67eb08d2041279afa68d00129b1ae49b4bcd9",
+      "src/models/BaseModel.py": "4f9c88ffd9392715485eff976fb9822cfb16ba61ec637801c6f85fadb9f3f8d4",
+      "scripts/tune_varbpr.py": "85fa9ace2e469abe6e805fb3eda8d5e96a96c536ca20df53b03cb7874da35c9c"
+    },
+    "data": {
+      "Grocery_and_Gourmet_Food": {
+        "train": "75847958fbcfec35dd0a20bda43432c22a5d7e5b5fe571fef0b25ff580b475f4",
+        "dev": "39a17a018a883991cce4404a0e9d38bc7f1fda09fb8fafabd3b3e5811fdb9c80",
+        "test": "3e0ac1cf6acc4e4a96964e7334a0a2f592097197ad36f25dc6b336154f834aa4"
+      }
+    },
+    "python": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:34:02) [GCC 14.3.0]",
+    "torch": "2.7.0+cu128",
+    "torch_cuda": "12.8",
+    "device": "cuda"
+  },
+  "checkpoint": null,
+  "checkpoint_epoch": null
+}

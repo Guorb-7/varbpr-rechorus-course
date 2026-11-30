@@ -1,0 +1,17 @@
+{
+  "rechorus_commit": "c164ec4303cc20ddcfbd1b57de366a481811d1e5",
+  "movielens_source": "https://files.grouplens.org/datasets/movielens/ml-1m.zip",
+  "movielens_raw_sha256": "a6898adb50b9ca05aa231689da44c217cb524e7ebd39d264c56e2832f2c54e20",
+  "splits": {
+    "Grocery_and_Gourmet_Food": {
+      "train.csv": "75847958fbcfec35dd0a20bda43432c22a5d7e5b5fe571fef0b25ff580b475f4",
+      "dev.csv": "39a17a018a883991cce4404a0e9d38bc7f1fda09fb8fafabd3b3e5811fdb9c80",
+      "test.csv": "3e0ac1cf6acc4e4a96964e7334a0a2f592097197ad36f25dc6b336154f834aa4"
+    },
+    "MovieLens_1M": {
+      "train.csv": "21897014fd563cb73e056d4e1f646fa69bdb55a6397efb3a4f599e303685c1cc",
+      "dev.csv": "6c71ef2b6b25b466b27a1f6756989499315efc3a66b7b5beef819a042084161c",
+      "test.csv": "84d72a699b4f2dd24821acbdf3ff483a57b1e6d81bd3d454e37e5936a1adb3ef"
+    }
+  }
+}

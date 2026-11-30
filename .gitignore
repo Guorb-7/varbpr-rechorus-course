@@ -1,0 +1,14 @@
+# Environments and local caches
+.venv/
+.cache/
+__pycache__/
+*.pyc
+# Training outputs; archived experiment_records/ are kept
+results/
+model/
+*.pt
+*.pkl
+# Fetch datasets from original providers; do not redistribute them
+data/**/*.csv
+data/**/*.zip
+data/**/ml-1m/

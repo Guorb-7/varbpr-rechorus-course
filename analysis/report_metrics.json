@@ -1,0 +1,554 @@
+{
+  "test": [
+    {
+      "dataset": "Grocery_and_Gourmet_Food",
+      "model": "BPRMF",
+      "seeds": 3,
+      "HR@5_mean": 0.3439,
+      "HR@5_std": 0.0011532562594670681,
+      "NDCG@5_mean": 0.23776666666666665,
+      "NDCG@5_std": 0.001115048578911857,
+      "HR@10_mean": 0.45113333333333333,
+      "HR@10_std": 0.003467467856135578,
+      "NDCG@10_mean": 0.2727,
+      "NDCG@10_std": 0.0018000000000000238,
+      "HR@20_mean": 0.559,
+      "HR@20_std": 0.005950630218724691,
+      "NDCG@20_mean": 0.2999,
+      "NDCG@20_std": 0.0019924858845171323
+    },
+    {
+      "dataset": "Grocery_and_Gourmet_Food",
+      "model": "LightGCN",
+      "seeds": 3,
+      "HR@5_mean": 0.37133333333333335,
+      "HR@5_std": 0.00015275252316520208,
+      "NDCG@5_mean": 0.25656666666666667,
+      "NDCG@5_std": 0.0010214368964029535,
+      "HR@10_mean": 0.48863333333333336,
+      "HR@10_std": 0.0008326663997864458,
+      "NDCG@10_mean": 0.29473333333333335,
+      "NDCG@10_std": 0.000814452781524701,
+      "HR@20_mean": 0.5986666666666667,
+      "HR@20_std": 0.0003055050463303557,
+      "NDCG@20_mean": 0.32253333333333334,
+      "NDCG@20_std": 0.0009865765724632364
+    },
+    {
+      "dataset": "Grocery_and_Gourmet_Food",
+      "model": "VarBPRMF_initial",
+      "seeds": 3,
+      "HR@5_mean": 0.3242,
+      "HR@5_std": 0.00295972971738976,
+      "NDCG@5_mean": 0.22393333333333332,
+      "NDCG@5_std": 0.0022188585654190234,
+      "HR@10_mean": 0.431,
+      "HR@10_std": 0.001799999999999996,
+      "NDCG@10_mean": 0.2586,
+      "NDCG@10_std": 0.0017691806012954177,
+      "HR@20_mean": 0.5392,
+      "HR@20_std": 0.002946183972531213,
+      "NDCG@20_mean": 0.28583333333333333,
+      "NDCG@20_std": 0.001721433511156703
+    },
+    {
+      "dataset": "Grocery_and_Gourmet_Food",
+      "model": "VarBPRMF_selected",
+      "seeds": 3,
+      "HR@5_mean": 0.3810140090366233,
+      "HR@5_std": 0.002273798220538016,
+      "NDCG@5_mean": 0.26213946912693,
+      "NDCG@5_std": 0.001382425444593892,
+      "HR@10_mean": 0.5094566673478192,
+      "HR@10_std": 0.0011074403104472707,
+      "NDCG@10_mean": 0.3039000491439396,
+      "NDCG@10_std": 0.00047535177202503954,
+      "HR@20_mean": 0.6229366755216493,
+      "HR@20_std": 0.0009070673821237719,
+      "NDCG@20_mean": 0.33255838368779034,
+      "NDCG@20_std": 0.0007954079073298199
+    },
+    {
+      "dataset": "MovieLens_1M",
+      "model": "BPRMF",
+      "seeds": 3,
+      "HR@5_mean": 0.3710333333333333,
+      "HR@5_std": 0.002318045153428481,
+      "NDCG@5_mean": 0.2533666666666667,
+      "NDCG@5_std": 0.0022501851775650374,
+      "HR@10_mean": 0.5529999999999999,
+      "HR@10_std": 0.00017320508075693275,
+      "NDCG@10_mean": 0.3121,
+      "NDCG@10_std": 0.0014106735979665728,
+      "HR@20_mean": 0.7416,
+      "HR@20_std": 0.0028792360097776334,
+      "NDCG@20_mean": 0.3599,
+      "NDCG@20_std": 0.0006557438524301828
+    },
+    {
+      "dataset": "MovieLens_1M",
+      "model": "LightGCN",
+      "seeds": 3,
+      "HR@5_mean": 0.3678,
+      "HR@5_std": 0.0032969683043669136,
+      "NDCG@5_mean": 0.25233333333333335,
+      "NDCG@5_std": 0.003234707611722174,
+      "HR@10_mean": 0.5487,
+      "HR@10_std": 0.0057192656871315325,
+      "NDCG@10_mean": 0.3106333333333333,
+      "NDCG@10_std": 0.003720663023351243,
+      "HR@20_mean": 0.7375333333333334,
+      "HR@20_std": 0.0022854612955229307,
+      "NDCG@20_mean": 0.3586,
+      "NDCG@20_std": 0.003019933774108302
+    },
+    {
+      "dataset": "MovieLens_1M",
+      "model": "VarBPRMF_initial",
+      "seeds": 3,
+      "HR@5_mean": 0.3651333333333333,
+      "HR@5_std": 0.007068474611493843,
+      "NDCG@5_mean": 0.24896666666666667,
+      "NDCG@5_std": 0.00631057313826038,
+      "HR@10_mean": 0.5459,
+      "HR@10_std": 0.009544108130150242,
+      "NDCG@10_mean": 0.30706666666666665,
+      "NDCG@10_std": 0.006857356147476465,
+      "HR@20_mean": 0.7349666666666667,
+      "HR@20_std": 0.010451953565402617,
+      "NDCG@20_mean": 0.3549333333333333,
+      "NDCG@20_std": 0.005804595880277382
+    },
+    {
+      "dataset": "MovieLens_1M",
+      "model": "VarBPRMF_selected",
+      "seeds": 3,
+      "HR@5_mean": 0.37381118070053354,
+      "HR@5_std": 0.0034852654143625044,
+      "NDCG@5_mean": 0.2532023616899471,
+      "NDCG@5_std": 0.003476119713183174,
+      "HR@10_mean": 0.5563674321503131,
+      "HR@10_std": 0.0057490297988372786,
+      "NDCG@10_mean": 0.31206827631033834,
+      "NDCG@10_std": 0.00419260215020861,
+      "HR@20_mean": 0.7440269079099977,
+      "HR@20_std": 0.002038784021253426,
+      "NDCG@20_mean": 0.3597329026523465,
+      "NDCG@20_std": 0.0031026261107922706
+    }
+  ],
+  "ablation": [
+    {
+      "dataset": "Grocery_and_Gourmet_Food",
+      "candidate": "designed_plugin",
+      "dev_ndcg20": 0.33523288315913413,
+      "config": {
+        "var_m": 2,
+        "var_n": 4,
+        "var_loss": "plugin",
+        "cpos": 4.0,
+        "cneg": 4.0,
+        "pos_rarity": 0.2,
+        "pos_hardness": 0.8,
+        "pos_quality": 0.0,
+        "neg_popularity": 0.0,
+        "neg_hardness": 1.0,
+        "neg_badquality": 0.0,
+        "l2": 1e-06
+      }
+    },
+    {
+      "dataset": "Grocery_and_Gourmet_Food",
+      "candidate": "designed_exact",
+      "dev_ndcg20": 0.3314820769671926,
+      "config": {
+        "var_m": 2,
+        "var_n": 4,
+        "var_loss": "exact",
+        "cpos": 4.0,
+        "cneg": 4.0,
+        "pos_rarity": 0.2,
+        "pos_hardness": 0.8,
+        "pos_quality": 0.0,
+        "neg_popularity": 0.0,
+        "neg_hardness": 1.0,
+        "neg_badquality": 0.0,
+        "l2": 1e-06
+      }
+    },
+    {
+      "dataset": "Grocery_and_Gourmet_Food",
+      "candidate": "uniform_plugin",
+      "dev_ndcg20": 0.3553508521033149,
+      "config": {
+        "var_m": 2,
+        "var_n": 4,
+        "var_loss": "plugin",
+        "cpos": 4.0,
+        "cneg": 4.0,
+        "pos_rarity": 0.0,
+        "pos_hardness": 0.0,
+        "pos_quality": 0.0,
+        "neg_popularity": 0.0,
+        "neg_hardness": 0.0,
+        "neg_badquality": 0.0,
+        "l2": 1e-06
+      }
+    },
+    {
+      "dataset": "Grocery_and_Gourmet_Food",
+      "candidate": "uniform_exact",
+      "dev_ndcg20": 0.3634273862513841,
+      "config": {
+        "var_m": 2,
+        "var_n": 4,
+        "var_loss": "exact",
+        "cpos": 4.0,
+        "cneg": 4.0,
+        "pos_rarity": 0.0,
+        "pos_hardness": 0.0,
+        "pos_quality": 0.0,
+        "neg_popularity": 0.0,
+        "neg_hardness": 0.0,
+        "neg_badquality": 0.0,
+        "l2": 1e-06
+      }
+    },
+    {
+      "dataset": "MovieLens_1M",
+      "candidate": "designed_plugin",
+      "dev_ndcg20": 0.37683846121004205,
+      "config": {
+        "var_m": 2,
+        "var_n": 4,
+        "var_loss": "plugin",
+        "cpos": 4.0,
+        "cneg": 4.0,
+        "pos_rarity": 0.2,
+        "pos_hardness": 0.8,
+        "pos_quality": 0.0,
+        "neg_popularity": 0.0,
+        "neg_hardness": 1.0,
+        "neg_badquality": 0.0,
+        "l2": 1e-06
+      }
+    },
+    {
+      "dataset": "MovieLens_1M",
+      "candidate": "designed_exact",
+      "dev_ndcg20": 0.3759811437703972,
+      "config": {
+        "var_m": 2,
+        "var_n": 4,
+        "var_loss": "exact",
+        "cpos": 4.0,
+        "cneg": 4.0,
+        "pos_rarity": 0.2,
+        "pos_hardness": 0.8,
+        "pos_quality": 0.0,
+        "neg_popularity": 0.0,
+        "neg_hardness": 1.0,
+        "neg_badquality": 0.0,
+        "l2": 1e-06
+      }
+    },
+    {
+      "dataset": "MovieLens_1M",
+      "candidate": "uniform_plugin",
+      "dev_ndcg20": 0.3643558374244475,
+      "config": {
+        "var_m": 2,
+        "var_n": 4,
+        "var_loss": "plugin",
+        "cpos": 4.0,
+        "cneg": 4.0,
+        "pos_rarity": 0.0,
+        "pos_hardness": 0.0,
+        "pos_quality": 0.0,
+        "neg_popularity": 0.0,
+        "neg_hardness": 0.0,
+        "neg_badquality": 0.0,
+        "l2": 1e-06
+      }
+    },
+    {
+      "dataset": "MovieLens_1M",
+      "candidate": "uniform_exact",
+      "dev_ndcg20": 0.37792253558877065,
+      "config": {
+        "var_m": 2,
+        "var_n": 4,
+        "var_loss": "exact",
+        "cpos": 4.0,
+        "cneg": 4.0,
+        "pos_rarity": 0.0,
+        "pos_hardness": 0.0,
+        "pos_quality": 0.0,
+        "neg_popularity": 0.0,
+        "neg_hardness": 0.0,
+        "neg_badquality": 0.0,
+        "l2": 1e-06
+      }
+    }
+  ],
+  "search": [
+    {
+      "dataset": "Grocery_and_Gourmet_Food",
+      "candidate": "anchor",
+      "dev_ndcg20": 0.3634273862513841,
+      "config": {
+        "var_m": 2,
+        "var_n": 4,
+        "var_loss": "exact",
+        "cpos": 4.0,
+        "cneg": 4.0,
+        "pos_rarity": 0.0,
+        "pos_hardness": 0.0,
+        "pos_quality": 0.0,
+        "neg_popularity": 0.0,
+        "neg_hardness": 0.0,
+        "neg_badquality": 0.0,
+        "l2": 1e-06
+      }
+    },
+    {
+      "dataset": "Grocery_and_Gourmet_Food",
+      "candidate": "c1",
+      "dev_ndcg20": 0.3587574019045417,
+      "config": {
+        "var_m": 2,
+        "var_n": 4,
+        "var_loss": "exact",
+        "cpos": 1.0,
+        "cneg": 1.0,
+        "pos_rarity": 0.0,
+        "pos_hardness": 0.0,
+        "pos_quality": 0.0,
+        "neg_popularity": 0.0,
+        "neg_hardness": 0.0,
+        "neg_badquality": 0.0,
+        "l2": 1e-06
+      }
+    },
+    {
+      "dataset": "Grocery_and_Gourmet_Food",
+      "candidate": "c8",
+      "dev_ndcg20": 0.3601376802052906,
+      "config": {
+        "var_m": 2,
+        "var_n": 4,
+        "var_loss": "exact",
+        "cpos": 8.0,
+        "cneg": 8.0,
+        "pos_rarity": 0.0,
+        "pos_hardness": 0.0,
+        "pos_quality": 0.0,
+        "neg_popularity": 0.0,
+        "neg_hardness": 0.0,
+        "neg_badquality": 0.0,
+        "l2": 1e-06
+      }
+    },
+    {
+      "dataset": "Grocery_and_Gourmet_Food",
+      "candidate": "n16",
+      "dev_ndcg20": 0.3699996453404624,
+      "config": {
+        "var_m": 2,
+        "var_n": 16,
+        "var_loss": "exact",
+        "cpos": 4.0,
+        "cneg": 4.0,
+        "pos_rarity": 0.0,
+        "pos_hardness": 0.0,
+        "pos_quality": 0.0,
+        "neg_popularity": 0.0,
+        "neg_hardness": 0.0,
+        "neg_badquality": 0.0,
+        "l2": 1e-06
+      }
+    },
+    {
+      "dataset": "Grocery_and_Gourmet_Food",
+      "candidate": "m1",
+      "dev_ndcg20": 0.3629510445213785,
+      "config": {
+        "var_m": 1,
+        "var_n": 4,
+        "var_loss": "exact",
+        "cpos": 4.0,
+        "cneg": 4.0,
+        "pos_rarity": 0.0,
+        "pos_hardness": 0.0,
+        "pos_quality": 0.0,
+        "neg_popularity": 0.0,
+        "neg_hardness": 0.0,
+        "neg_badquality": 0.0,
+        "l2": 1e-06
+      }
+    },
+    {
+      "dataset": "Grocery_and_Gourmet_Food",
+      "candidate": "l2_1e5",
+      "dev_ndcg20": 0.3911653728006304,
+      "config": {
+        "var_m": 2,
+        "var_n": 4,
+        "var_loss": "exact",
+        "cpos": 4.0,
+        "cneg": 4.0,
+        "pos_rarity": 0.0,
+        "pos_hardness": 0.0,
+        "pos_quality": 0.0,
+        "neg_popularity": 0.0,
+        "neg_hardness": 0.0,
+        "neg_badquality": 0.0,
+        "l2": 1e-05
+      }
+    },
+    {
+      "dataset": "MovieLens_1M",
+      "candidate": "anchor",
+      "dev_ndcg20": 0.37792253558877065,
+      "config": {
+        "var_m": 2,
+        "var_n": 4,
+        "var_loss": "exact",
+        "cpos": 4.0,
+        "cneg": 4.0,
+        "pos_rarity": 0.0,
+        "pos_hardness": 0.0,
+        "pos_quality": 0.0,
+        "neg_popularity": 0.0,
+        "neg_hardness": 0.0,
+        "neg_badquality": 0.0,
+        "l2": 1e-06
+      }
+    },
+    {
+      "dataset": "MovieLens_1M",
+      "candidate": "c1",
+      "dev_ndcg20": 0.35793729560199267,
+      "config": {
+        "var_m": 2,
+        "var_n": 4,
+        "var_loss": "exact",
+        "cpos": 1.0,
+        "cneg": 1.0,
+        "pos_rarity": 0.0,
+        "pos_hardness": 0.0,
+        "pos_quality": 0.0,
+        "neg_popularity": 0.0,
+        "neg_hardness": 0.0,
+        "neg_badquality": 0.0,
+        "l2": 1e-06
+      }
+    },
+    {
+      "dataset": "MovieLens_1M",
+      "candidate": "c8",
+      "dev_ndcg20": 0.3771444842099916,
+      "config": {
+        "var_m": 2,
+        "var_n": 4,
+        "var_loss": "exact",
+        "cpos": 8.0,
+        "cneg": 8.0,
+        "pos_rarity": 0.0,
+        "pos_hardness": 0.0,
+        "pos_quality": 0.0,
+        "neg_popularity": 0.0,
+        "neg_hardness": 0.0,
+        "neg_badquality": 0.0,
+        "l2": 1e-06
+      }
+    },
+    {
+      "dataset": "MovieLens_1M",
+      "candidate": "n16",
+      "dev_ndcg20": 0.3799016746480433,
+      "config": {
+        "var_m": 2,
+        "var_n": 16,
+        "var_loss": "exact",
+        "cpos": 4.0,
+        "cneg": 4.0,
+        "pos_rarity": 0.0,
+        "pos_hardness": 0.0,
+        "pos_quality": 0.0,
+        "neg_popularity": 0.0,
+        "neg_hardness": 0.0,
+        "neg_badquality": 0.0,
+        "l2": 1e-06
+      }
+    },
+    {
+      "dataset": "MovieLens_1M",
+      "candidate": "m1",
+      "dev_ndcg20": 0.3779199686985705,
+      "config": {
+        "var_m": 1,
+        "var_n": 4,
+        "var_loss": "exact",
+        "cpos": 4.0,
+        "cneg": 4.0,
+        "pos_rarity": 0.0,
+        "pos_hardness": 0.0,
+        "pos_quality": 0.0,
+        "neg_popularity": 0.0,
+        "neg_hardness": 0.0,
+        "neg_badquality": 0.0,
+        "l2": 1e-06
+      }
+    },
+    {
+      "dataset": "MovieLens_1M",
+      "candidate": "l2_1e5",
+      "dev_ndcg20": 0.3784428469070987,
+      "config": {
+        "var_m": 2,
+        "var_n": 4,
+        "var_loss": "exact",
+        "cpos": 4.0,
+        "cneg": 4.0,
+        "pos_rarity": 0.0,
+        "pos_hardness": 0.0,
+        "pos_quality": 0.0,
+        "neg_popularity": 0.0,
+        "neg_hardness": 0.0,
+        "neg_badquality": 0.0,
+        "l2": 1e-05
+      }
+    }
+  ],
+  "selected": {
+    "Grocery_and_Gourmet_Food": {
+      "var_m": 2,
+      "var_n": 4,
+      "var_loss": "exact",
+      "cpos": 4.0,
+      "cneg": 4.0,
+      "pos_rarity": 0.0,
+      "pos_hardness": 0.0,
+      "pos_quality": 0.0,
+      "neg_popularity": 0.0,
+      "neg_hardness": 0.0,
+      "neg_badquality": 0.0,
+      "l2": 1e-05
+    },
+    "MovieLens_1M": {
+      "var_m": 2,
+      "var_n": 16,
+      "var_loss": "exact",
+      "cpos": 4.0,
+      "cneg": 4.0,
+      "pos_rarity": 0.0,
+      "pos_hardness": 0.0,
+      "pos_quality": 0.0,
+      "neg_popularity": 0.0,
+      "neg_hardness": 0.0,
+      "neg_badquality": 0.0,
+      "l2": 1e-06
+    }
+  }
+}

@@ -1,0 +1,95 @@
+INFO:root:Namespace(model_name='VarBPRMF', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-11-30 19:37:31 ---------------------------------------------
+INFO:root:
+=============================================
+ Arguments            | Values               
+=============================================
+ batch_size           | 1024                
+ cneg                 | 4.0                 
+ cpos                 | 4.0                 
+ data_appendix        |                     
+ dataset              | MovieLens_1M        
+ dropout              | 0                   
+ early_stop           | 10                  
+ emb_size             | 64                  
+ epoch                | 100                 
+ eval_batch_size      | 512                 
+ gpu                  | 0                   
+ hardness_tau         | 0.5                 
+ l2                   | 1e-05               
+ lr                   | 0.001               
+ main_metric          | NDCG@20             
+ neg_badquality       | 0.0                 
+ neg_hardness         | 0.0                 
+ neg_popularity       | 0.0                 
+ num_neg              | 1                   
+ num_workers          | 0                   
+ optimizer            | Adam                
+ pos_hardness         | 0.0                 
+ pos_quality          | 0.0                 
+ pos_rarity           | 0.0                 
+ random_seed          | 0                   
+ result_json          | /home/grb/Documen...
+ save_final_results   | 0                   
+ test_all             | 0                   
+ test_before_training | 0                   
+ topk                 | 5,10,20             
+ validation_only      | 1                   
+ var_loss             | exact               
+ var_m                | 2                   
+ var_n                | 4                   
+=============================================
+INFO:root:Device: cuda
+INFO:root:Reading data from "/home/grb/Documents/Codex/2026-11-27/new-chat/outputs/varbpr-rechorus/data", dataset = "MovieLens_1M" 
+INFO:root:Counting dataset statistics...
+INFO:root:"# user": 6032, "# item": 3125, "# entry": 574197
+INFO:root:Save corpus to /home/grb/Documents/Codex/2026-11-27/new-chat/outputs/varbpr-rechorus/data/MovieLens_1M/BaseReader.pkl
+INFO:root:#params: 586176
+INFO:root:VarBPRMF(
+  (u_embeddings): Embedding(6033, 64)
+  (i_embeddings): Embedding(3126, 64)
+)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=0.4066 [12.9 s]	dev=(HR@20:0.6956,NDCG@20:0.3294) [0.0 s] *
+INFO:root:Epoch 2     loss=0.2154 [12.0 s]	dev=(HR@20:0.7186,NDCG@20:0.3401) [0.0 s] *
+INFO:root:Epoch 3     loss=0.1981 [11.9 s]	dev=(HR@20:0.7334,NDCG@20:0.3514) [0.0 s] *
+INFO:root:Epoch 4     loss=0.1841 [11.9 s]	dev=(HR@20:0.7385,NDCG@20:0.3544) [0.0 s] *
+INFO:root:Epoch 5     loss=0.1754 [11.9 s]	dev=(HR@20:0.7498,NDCG@20:0.3610) [0.0 s] *
+INFO:root:Epoch 6     loss=0.1683 [12.1 s]	dev=(HR@20:0.7506,NDCG@20:0.3640) [0.0 s] *
+INFO:root:Epoch 7     loss=0.1634 [11.8 s]	dev=(HR@20:0.7529,NDCG@20:0.3659) [0.0 s] *
+INFO:root:Epoch 8     loss=0.1594 [12.0 s]	dev=(HR@20:0.7568,NDCG@20:0.3681) [0.0 s] *
+INFO:root:Epoch 9     loss=0.1564 [12.1 s]	dev=(HR@20:0.7584,NDCG@20:0.3700) [0.0 s] *
+INFO:root:Epoch 10    loss=0.1539 [12.0 s]	dev=(HR@20:0.7576,NDCG@20:0.3679) [0.0 s]
+INFO:root:Epoch 11    loss=0.1522 [12.1 s]	dev=(HR@20:0.7611,NDCG@20:0.3727) [0.0 s] *
+INFO:root:Epoch 12    loss=0.1513 [12.0 s]	dev=(HR@20:0.7607,NDCG@20:0.3718) [0.0 s]
+INFO:root:Epoch 13    loss=0.1497 [11.8 s]	dev=(HR@20:0.7635,NDCG@20:0.3738) [0.0 s] *
+INFO:root:Epoch 14    loss=0.1494 [12.1 s]	dev=(HR@20:0.7627,NDCG@20:0.3743) [0.0 s] *
+INFO:root:Epoch 15    loss=0.1486 [12.1 s]	dev=(HR@20:0.7639,NDCG@20:0.3742) [0.0 s]
+INFO:root:Epoch 16    loss=0.1480 [12.0 s]	dev=(HR@20:0.7611,NDCG@20:0.3746) [0.0 s] *
+INFO:root:Epoch 17    loss=0.1474 [12.1 s]	dev=(HR@20:0.7635,NDCG@20:0.3762) [0.0 s] *
+INFO:root:Epoch 18    loss=0.1467 [12.0 s]	dev=(HR@20:0.7666,NDCG@20:0.3756) [0.0 s]
+INFO:root:Epoch 19    loss=0.1463 [12.1 s]	dev=(HR@20:0.7639,NDCG@20:0.3737) [0.0 s]
+INFO:root:Epoch 20    loss=0.1462 [11.9 s]	dev=(HR@20:0.7674,NDCG@20:0.3745) [0.0 s]
+INFO:root:Epoch 21    loss=0.1459 [11.9 s]	dev=(HR@20:0.7639,NDCG@20:0.3735) [0.0 s]
+INFO:root:Epoch 22    loss=0.1460 [12.0 s]	dev=(HR@20:0.7662,NDCG@20:0.3753) [0.0 s]
+INFO:root:Epoch 23    loss=0.1457 [12.2 s]	dev=(HR@20:0.7658,NDCG@20:0.3742) [0.0 s]
+INFO:root:Epoch 24    loss=0.1450 [12.1 s]	dev=(HR@20:0.7611,NDCG@20:0.3733) [0.0 s]
+INFO:root:Epoch 25    loss=0.1446 [12.0 s]	dev=(HR@20:0.7650,NDCG@20:0.3760) [0.0 s]
+INFO:root:Epoch 26    loss=0.1446 [12.0 s]	dev=(HR@20:0.7689,NDCG@20:0.3784) [0.0 s] *
+INFO:root:Epoch 27    loss=0.1446 [12.3 s]	dev=(HR@20:0.7666,NDCG@20:0.3754) [0.0 s]
+INFO:root:Epoch 28    loss=0.1440 [12.3 s]	dev=(HR@20:0.7654,NDCG@20:0.3773) [0.0 s]
+INFO:root:Epoch 29    loss=0.1441 [12.2 s]	dev=(HR@20:0.7674,NDCG@20:0.3769) [0.0 s]
+INFO:root:Epoch 30    loss=0.1438 [12.0 s]	dev=(HR@20:0.7639,NDCG@20:0.3734) [0.0 s]
+INFO:root:Epoch 31    loss=0.1438 [12.1 s]	dev=(HR@20:0.7701,NDCG@20:0.3763) [0.0 s]
+INFO:root:Epoch 32    loss=0.1437 [12.1 s]	dev=(HR@20:0.7717,NDCG@20:0.3774) [0.0 s]
+INFO:root:Epoch 33    loss=0.1435 [12.0 s]	dev=(HR@20:0.7674,NDCG@20:0.3759) [0.0 s]
+INFO:root:Epoch 34    loss=0.1437 [12.0 s]	dev=(HR@20:0.7689,NDCG@20:0.3766) [0.0 s]
+INFO:root:Epoch 35    loss=0.1435 [12.0 s]	dev=(HR@20:0.7681,NDCG@20:0.3770) [0.0 s]
+INFO:root:Early stop at 35 based on dev result.
+INFO:root:
+Best Iter(dev)=   26	 dev=(HR@20:0.7689,NDCG@20:0.3784) [422.3 s] 
+INFO:root:Load model from /home/grb/Documents/Codex/2026-11-27/new-chat/outputs/varbpr-rechorus/results/tuning/cuda/dev_v1/search/MovieLens_1M/l2_1e5__seed0/model.pt
+INFO:root:
+Dev  After Training: (HR@5:0.4075,NDCG@5:0.2749,HR@10:0.5867,NDCG@10:0.3325,HR@20:0.7689,NDCG@20:0.3784)
+INFO:root:
+--------------------------------------------- END: 2026-11-30 19:44:34 ---------------------------------------------

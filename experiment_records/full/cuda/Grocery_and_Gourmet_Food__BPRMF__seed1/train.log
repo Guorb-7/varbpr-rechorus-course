@@ -1,0 +1,144 @@
+INFO:root:Namespace(model_name='BPRMF', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-11-30 17:06:27 ---------------------------------------------
+INFO:root:
+===========================================
+ Arguments          | Values               
+===========================================
+ batch_size         | 1024                
+ data_appendix      |                     
+ dataset            | Grocery_and_Gourm...
+ dropout            | 0                   
+ early_stop         | 10                  
+ emb_size           | 64                  
+ epoch              | 100                 
+ eval_batch_size    | 512                 
+ gpu                | 0                   
+ l2                 | 1e-06               
+ lr                 | 0.001               
+ main_metric        | NDCG@20             
+ num_neg            | 1                   
+ num_workers        | 0                   
+ optimizer          | Adam                
+ random_seed        | 1                   
+ save_final_results | 0                   
+ test_all           | 0                   
+ topk               | 5,10,20             
+===========================================
+INFO:root:Device: cuda
+INFO:root:Load corpus from /home/grb/Documents/Codex/2026-11-27/new-chat/outputs/varbpr-rechorus/data/Grocery_and_Gourmet_Food/BaseReader.pkl
+INFO:root:#params: 1497344
+INFO:root:BPRMF(
+  (u_embeddings): Embedding(14682, 64)
+  (i_embeddings): Embedding(8714, 64)
+)
+INFO:root:Test Before Training: (HR@5:0.0495,NDCG@5:0.0292,HR@10:0.0971,NDCG@10:0.0445,HR@20:0.1984,NDCG@20:0.0698)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=0.6926 [1.4 s]	dev=(HR@20:0.3697,NDCG@20:0.1756) [0.0 s] *
+INFO:root:Epoch 2     loss=0.6540 [0.6 s]	dev=(HR@20:0.4543,NDCG@20:0.2194) [0.0 s] *
+INFO:root:Epoch 3     loss=0.5467 [0.6 s]	dev=(HR@20:0.4828,NDCG@20:0.2369) [0.0 s] *
+INFO:root:Epoch 4     loss=0.4811 [0.6 s]	dev=(HR@20:0.5039,NDCG@20:0.2508) [0.0 s] *
+INFO:root:Epoch 5     loss=0.4428 [0.6 s]	dev=(HR@20:0.5176,NDCG@20:0.2636) [0.0 s] *
+INFO:root:Epoch 6     loss=0.4123 [0.6 s]	dev=(HR@20:0.5309,NDCG@20:0.2738) [0.0 s] *
+INFO:root:Epoch 7     loss=0.3851 [0.6 s]	dev=(HR@20:0.5418,NDCG@20:0.2844) [0.0 s] *
+INFO:root:Epoch 8     loss=0.3587 [0.6 s]	dev=(HR@20:0.5515,NDCG@20:0.2929) [0.0 s] *
+INFO:root:Epoch 9     loss=0.3347 [0.6 s]	dev=(HR@20:0.5592,NDCG@20:0.2986) [0.0 s] *
+INFO:root:Epoch 10    loss=0.3133 [0.6 s]	dev=(HR@20:0.5634,NDCG@20:0.3027) [0.0 s] *
+INFO:root:Epoch 11    loss=0.2918 [0.6 s]	dev=(HR@20:0.5705,NDCG@20:0.3070) [0.0 s] *
+INFO:root:Epoch 12    loss=0.2706 [0.6 s]	dev=(HR@20:0.5756,NDCG@20:0.3116) [0.0 s] *
+INFO:root:Epoch 13    loss=0.2521 [0.5 s]	dev=(HR@20:0.5812,NDCG@20:0.3157) [0.0 s] *
+INFO:root:Epoch 14    loss=0.2375 [0.5 s]	dev=(HR@20:0.5831,NDCG@20:0.3185) [0.0 s] *
+INFO:root:Epoch 15    loss=0.2196 [0.5 s]	dev=(HR@20:0.5856,NDCG@20:0.3219) [0.0 s] *
+INFO:root:Epoch 16    loss=0.2054 [0.5 s]	dev=(HR@20:0.5886,NDCG@20:0.3250) [0.0 s] *
+INFO:root:Epoch 17    loss=0.1906 [0.5 s]	dev=(HR@20:0.5927,NDCG@20:0.3276) [0.0 s] *
+INFO:root:Epoch 18    loss=0.1796 [0.5 s]	dev=(HR@20:0.5968,NDCG@20:0.3302) [0.0 s] *
+INFO:root:Epoch 19    loss=0.1666 [0.5 s]	dev=(HR@20:0.5981,NDCG@20:0.3326) [0.0 s] *
+INFO:root:Epoch 20    loss=0.1568 [0.5 s]	dev=(HR@20:0.5998,NDCG@20:0.3344) [0.0 s] *
+INFO:root:Epoch 21    loss=0.1459 [0.5 s]	dev=(HR@20:0.6012,NDCG@20:0.3360) [0.0 s] *
+INFO:root:Epoch 22    loss=0.1365 [0.5 s]	dev=(HR@20:0.6029,NDCG@20:0.3373) [0.0 s] *
+INFO:root:Epoch 23    loss=0.1289 [0.5 s]	dev=(HR@20:0.6030,NDCG@20:0.3385) [0.0 s] *
+INFO:root:Epoch 24    loss=0.1216 [0.5 s]	dev=(HR@20:0.6042,NDCG@20:0.3397) [0.0 s] *
+INFO:root:Epoch 25    loss=0.1153 [0.5 s]	dev=(HR@20:0.6049,NDCG@20:0.3403) [0.0 s] *
+INFO:root:Epoch 26    loss=0.1088 [0.5 s]	dev=(HR@20:0.6069,NDCG@20:0.3424) [0.0 s] *
+INFO:root:Epoch 27    loss=0.1028 [0.5 s]	dev=(HR@20:0.6076,NDCG@20:0.3432) [0.0 s] *
+INFO:root:Epoch 28    loss=0.0973 [0.5 s]	dev=(HR@20:0.6079,NDCG@20:0.3434) [0.0 s] *
+INFO:root:Epoch 29    loss=0.0922 [0.5 s]	dev=(HR@20:0.6096,NDCG@20:0.3436) [0.0 s] *
+INFO:root:Epoch 30    loss=0.0874 [0.5 s]	dev=(HR@20:0.6102,NDCG@20:0.3443) [0.0 s] *
+INFO:root:Epoch 31    loss=0.0824 [0.5 s]	dev=(HR@20:0.6099,NDCG@20:0.3444) [0.0 s] *
+INFO:root:Epoch 32    loss=0.0802 [0.5 s]	dev=(HR@20:0.6112,NDCG@20:0.3449) [0.0 s] *
+INFO:root:Epoch 33    loss=0.0767 [0.6 s]	dev=(HR@20:0.6113,NDCG@20:0.3458) [0.0 s] *
+INFO:root:Epoch 34    loss=0.0722 [0.6 s]	dev=(HR@20:0.6111,NDCG@20:0.3459) [0.0 s] *
+INFO:root:Epoch 35    loss=0.0696 [0.6 s]	dev=(HR@20:0.6110,NDCG@20:0.3465) [0.0 s] *
+INFO:root:Epoch 36    loss=0.0664 [0.6 s]	dev=(HR@20:0.6118,NDCG@20:0.3469) [0.0 s] *
+INFO:root:Epoch 37    loss=0.0647 [0.5 s]	dev=(HR@20:0.6111,NDCG@20:0.3470) [0.0 s] *
+INFO:root:Epoch 38    loss=0.0625 [0.6 s]	dev=(HR@20:0.6113,NDCG@20:0.3467) [0.0 s]
+INFO:root:Epoch 39    loss=0.0601 [0.6 s]	dev=(HR@20:0.6107,NDCG@20:0.3468) [0.0 s]
+INFO:root:Epoch 40    loss=0.0579 [0.6 s]	dev=(HR@20:0.6115,NDCG@20:0.3476) [0.0 s] *
+INFO:root:Epoch 41    loss=0.0566 [0.6 s]	dev=(HR@20:0.6117,NDCG@20:0.3478) [0.0 s] *
+INFO:root:Epoch 42    loss=0.0548 [0.5 s]	dev=(HR@20:0.6117,NDCG@20:0.3482) [0.0 s] *
+INFO:root:Epoch 43    loss=0.0524 [0.5 s]	dev=(HR@20:0.6124,NDCG@20:0.3482) [0.0 s] *
+INFO:root:Epoch 44    loss=0.0504 [0.5 s]	dev=(HR@20:0.6122,NDCG@20:0.3481) [0.0 s]
+INFO:root:Epoch 45    loss=0.0493 [0.5 s]	dev=(HR@20:0.6125,NDCG@20:0.3489) [0.0 s] *
+INFO:root:Epoch 46    loss=0.0484 [0.5 s]	dev=(HR@20:0.6118,NDCG@20:0.3487) [0.0 s]
+INFO:root:Epoch 47    loss=0.0476 [0.5 s]	dev=(HR@20:0.6119,NDCG@20:0.3485) [0.0 s]
+INFO:root:Epoch 48    loss=0.0454 [0.5 s]	dev=(HR@20:0.6133,NDCG@20:0.3489) [0.0 s]
+INFO:root:Epoch 49    loss=0.0448 [0.6 s]	dev=(HR@20:0.6136,NDCG@20:0.3499) [0.0 s] *
+INFO:root:Epoch 50    loss=0.0439 [0.6 s]	dev=(HR@20:0.6137,NDCG@20:0.3496) [0.0 s]
+INFO:root:Epoch 51    loss=0.0431 [0.6 s]	dev=(HR@20:0.6128,NDCG@20:0.3500) [0.0 s] *
+INFO:root:Epoch 52    loss=0.0428 [0.6 s]	dev=(HR@20:0.6123,NDCG@20:0.3496) [0.0 s]
+INFO:root:Epoch 53    loss=0.0410 [0.6 s]	dev=(HR@20:0.6126,NDCG@20:0.3505) [0.0 s] *
+INFO:root:Epoch 54    loss=0.0403 [0.6 s]	dev=(HR@20:0.6122,NDCG@20:0.3506) [0.0 s] *
+INFO:root:Epoch 55    loss=0.0392 [0.6 s]	dev=(HR@20:0.6138,NDCG@20:0.3513) [0.0 s] *
+INFO:root:Epoch 56    loss=0.0388 [0.6 s]	dev=(HR@20:0.6141,NDCG@20:0.3517) [0.0 s] *
+INFO:root:Epoch 57    loss=0.0385 [0.6 s]	dev=(HR@20:0.6145,NDCG@20:0.3519) [0.0 s] *
+INFO:root:Epoch 58    loss=0.0376 [0.6 s]	dev=(HR@20:0.6142,NDCG@20:0.3515) [0.0 s]
+INFO:root:Epoch 59    loss=0.0373 [0.6 s]	dev=(HR@20:0.6144,NDCG@20:0.3517) [0.0 s]
+INFO:root:Epoch 60    loss=0.0372 [0.6 s]	dev=(HR@20:0.6155,NDCG@20:0.3518) [0.0 s]
+INFO:root:Epoch 61    loss=0.0359 [0.6 s]	dev=(HR@20:0.6149,NDCG@20:0.3520) [0.0 s] *
+INFO:root:Epoch 62    loss=0.0354 [0.6 s]	dev=(HR@20:0.6151,NDCG@20:0.3521) [0.0 s] *
+INFO:root:Epoch 63    loss=0.0351 [0.6 s]	dev=(HR@20:0.6153,NDCG@20:0.3518) [0.0 s]
+INFO:root:Epoch 64    loss=0.0342 [0.5 s]	dev=(HR@20:0.6145,NDCG@20:0.3519) [0.0 s]
+INFO:root:Epoch 65    loss=0.0339 [0.5 s]	dev=(HR@20:0.6151,NDCG@20:0.3527) [0.0 s] *
+INFO:root:Epoch 66    loss=0.0348 [0.5 s]	dev=(HR@20:0.6146,NDCG@20:0.3526) [0.0 s]
+INFO:root:Epoch 67    loss=0.0338 [0.5 s]	dev=(HR@20:0.6151,NDCG@20:0.3524) [0.0 s]
+INFO:root:Epoch 68    loss=0.0336 [0.5 s]	dev=(HR@20:0.6148,NDCG@20:0.3524) [0.0 s]
+INFO:root:Epoch 69    loss=0.0330 [0.6 s]	dev=(HR@20:0.6139,NDCG@20:0.3522) [0.0 s]
+INFO:root:Epoch 70    loss=0.0332 [0.6 s]	dev=(HR@20:0.6148,NDCG@20:0.3526) [0.0 s]
+INFO:root:Epoch 71    loss=0.0326 [0.6 s]	dev=(HR@20:0.6151,NDCG@20:0.3532) [0.0 s] *
+INFO:root:Epoch 72    loss=0.0322 [0.6 s]	dev=(HR@20:0.6131,NDCG@20:0.3526) [0.0 s]
+INFO:root:Epoch 73    loss=0.0323 [0.6 s]	dev=(HR@20:0.6142,NDCG@20:0.3530) [0.0 s]
+INFO:root:Epoch 74    loss=0.0318 [0.6 s]	dev=(HR@20:0.6143,NDCG@20:0.3535) [0.0 s] *
+INFO:root:Epoch 75    loss=0.0317 [0.6 s]	dev=(HR@20:0.6141,NDCG@20:0.3536) [0.0 s] *
+INFO:root:Epoch 76    loss=0.0309 [0.6 s]	dev=(HR@20:0.6137,NDCG@20:0.3539) [0.0 s] *
+INFO:root:Epoch 77    loss=0.0308 [0.5 s]	dev=(HR@20:0.6129,NDCG@20:0.3544) [0.0 s] *
+INFO:root:Epoch 78    loss=0.0310 [0.5 s]	dev=(HR@20:0.6124,NDCG@20:0.3547) [0.0 s] *
+INFO:root:Epoch 79    loss=0.0309 [0.5 s]	dev=(HR@20:0.6121,NDCG@20:0.3540) [0.0 s]
+INFO:root:Epoch 80    loss=0.0314 [0.5 s]	dev=(HR@20:0.6121,NDCG@20:0.3544) [0.0 s]
+INFO:root:Epoch 81    loss=0.0304 [0.5 s]	dev=(HR@20:0.6130,NDCG@20:0.3545) [0.0 s]
+INFO:root:Epoch 82    loss=0.0308 [0.5 s]	dev=(HR@20:0.6147,NDCG@20:0.3549) [0.0 s] *
+INFO:root:Epoch 83    loss=0.0301 [0.5 s]	dev=(HR@20:0.6143,NDCG@20:0.3553) [0.0 s] *
+INFO:root:Epoch 84    loss=0.0299 [0.5 s]	dev=(HR@20:0.6142,NDCG@20:0.3549) [0.0 s]
+INFO:root:Epoch 85    loss=0.0295 [0.6 s]	dev=(HR@20:0.6146,NDCG@20:0.3549) [0.0 s]
+INFO:root:Epoch 86    loss=0.0294 [0.6 s]	dev=(HR@20:0.6141,NDCG@20:0.3550) [0.0 s]
+INFO:root:Epoch 87    loss=0.0295 [0.6 s]	dev=(HR@20:0.6141,NDCG@20:0.3548) [0.0 s]
+INFO:root:Epoch 88    loss=0.0298 [0.5 s]	dev=(HR@20:0.6149,NDCG@20:0.3553) [0.0 s]
+INFO:root:Epoch 89    loss=0.0294 [0.5 s]	dev=(HR@20:0.6149,NDCG@20:0.3556) [0.0 s] *
+INFO:root:Epoch 90    loss=0.0289 [0.6 s]	dev=(HR@20:0.6145,NDCG@20:0.3557) [0.0 s] *
+INFO:root:Epoch 91    loss=0.0288 [0.6 s]	dev=(HR@20:0.6144,NDCG@20:0.3559) [0.0 s] *
+INFO:root:Epoch 92    loss=0.0292 [0.6 s]	dev=(HR@20:0.6149,NDCG@20:0.3553) [0.0 s]
+INFO:root:Epoch 93    loss=0.0291 [0.6 s]	dev=(HR@20:0.6145,NDCG@20:0.3555) [0.0 s]
+INFO:root:Epoch 94    loss=0.0288 [0.6 s]	dev=(HR@20:0.6155,NDCG@20:0.3560) [0.0 s] *
+INFO:root:Epoch 95    loss=0.0280 [0.5 s]	dev=(HR@20:0.6158,NDCG@20:0.3565) [0.0 s] *
+INFO:root:Epoch 96    loss=0.0282 [0.6 s]	dev=(HR@20:0.6158,NDCG@20:0.3564) [0.0 s]
+INFO:root:Epoch 97    loss=0.0278 [0.6 s]	dev=(HR@20:0.6164,NDCG@20:0.3566) [0.0 s] *
+INFO:root:Epoch 98    loss=0.0278 [0.6 s]	dev=(HR@20:0.6152,NDCG@20:0.3568) [0.0 s] *
+INFO:root:Epoch 99    loss=0.0285 [0.5 s]	dev=(HR@20:0.6143,NDCG@20:0.3566) [0.0 s]
+INFO:root:Epoch 100   loss=0.0281 [0.5 s]	dev=(HR@20:0.6149,NDCG@20:0.3561) [0.0 s]
+INFO:root:
+Best Iter(dev)=   98	 dev=(HR@20:0.6152,NDCG@20:0.3568) [59.3 s] 
+INFO:root:Load model from /home/grb/Documents/Codex/2026-11-27/new-chat/outputs/varbpr-rechorus/results/full/cuda/Grocery_and_Gourmet_Food__BPRMF__seed1/model.pt
+INFO:root:
+Dev  After Training: (HR@5:0.4098,NDCG@5:0.2972,HR@10:0.5161,NDCG@10:0.3318,HR@20:0.6152,NDCG@20:0.3568)
+INFO:root:
+Test After Training: (HR@5:0.3448,NDCG@5:0.2386,HR@10:0.4550,NDCG@10:0.2745,HR@20:0.5649,NDCG@20:0.3022)
+INFO:root:
+--------------------------------------------- END: 2026-11-30 17:07:27 ---------------------------------------------

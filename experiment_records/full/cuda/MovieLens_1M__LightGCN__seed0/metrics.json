@@ -1,0 +1,14 @@
+{
+  "dataset": "MovieLens_1M",
+  "model": "LightGCN",
+  "seed": 0,
+  "epochs_budget": 100,
+  "best_epoch": 29,
+  "seconds": 211.84,
+  "HR@5": 0.3695,
+  "NDCG@5": 0.2534,
+  "HR@10": 0.5452,
+  "NDCG@10": 0.3098,
+  "HR@20": 0.7387,
+  "NDCG@20": 0.359
+}
